@@ -1,0 +1,16 @@
+# Environment variables
+.env
+.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Output and temporary files
+assets/
+final_video.mp4
+
+# Editor
+.vscode/
+.idea/

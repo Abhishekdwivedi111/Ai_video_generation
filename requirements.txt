@@ -1,0 +1,6 @@
+groq
+edge-tts
+requests
+moviepy<2.0.0
+python-dotenv
+asyncio
